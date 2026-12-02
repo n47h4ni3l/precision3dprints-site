@@ -244,6 +244,38 @@ p{ margin:0 0 1em; color: var(--ink-soft); }
 .price-card h3{ font-size: 1rem; margin-bottom: 6px; }
 .price-card p{ font-size: .9rem; margin:0; }
 .pricing-note{ font-size: .92rem; margin-top: 24px; }
+.invoice-payments{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 96px;
+}
+.invoice-payments h3{ margin: 0 0 3px; font-size: 1rem; }
+.invoice-payments p{ margin: 0; font-size: .875rem; }
+.payment-marks{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.payment-marks img{ width: auto; height: 36px; object-fit: contain; }
+@media (max-width: 560px){
+  .payment-marks{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(100%, 17rem);
+    column-gap: 10px;
+  }
+  .payment-marks li:last-child{ grid-column: span 2; }
+}
 .center-cta{ text-align:center; margin-top: 20px; }
 @media (max-width: 760px){ .pricing-grid{ grid-template-columns: 1fr; } }
 
